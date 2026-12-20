@@ -1,0 +1,12 @@
+SpeechRecognition
+PyAudio
+pyttsx3
+pyautogui
+pygame
+psutil
+requests
+wolframalpha
+python-dotenv
+numpy
+scikit-learn
+tensorflow
