@@ -1,0 +1,12 @@
+# Secret API keys - never commit
+.env
+
+# Personal music files
+music/*
+!music/README.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
